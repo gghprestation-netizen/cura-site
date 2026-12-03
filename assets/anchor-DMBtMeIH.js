@@ -1,0 +1,1 @@
+function n(r){const e=r.currentTarget.getAttribute("href")??"";if(!e.startsWith("#")||e.startsWith("#/"))return;r.preventDefault();const t=document.getElementById(decodeURIComponent(e.slice(1)));t&&(t.scrollIntoView({block:"start"}),t.hasAttribute("tabindex")||t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}))}export{n as g};
