@@ -9,4 +9,4 @@ Disallow: /pharmacie
 Disallow: /livraison
 Disallow: /operateur
 Disallow: /design
-# Sitemap: https://<adresse-du-site>/sitemap.xml — ligne écrite à la construction quand APP_BASE_URL est connue.
+Sitemap: https://gghprestation-netizen.github.io/cura-site/sitemap.xml
