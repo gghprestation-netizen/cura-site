@@ -1,1 +1,1 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Program%20Files/Git/cura-site/sw.js', { scope: '/Program%20Files/Git/cura-site/' })})}
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/cura-site/sw.js', { scope: '/cura-site/' })})}
